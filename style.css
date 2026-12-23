@@ -26,7 +26,7 @@ footer{overflow-wrap:anywhere}.liens{display:flex;flex-wrap:wrap;justify-content
 .planche>.logo{flex:0 0 55%;margin:auto}.planche>.mots{flex:1 1 40%;font-size:.9rem}
 .pcv .identite{order:-1}
 header{flex-direction:column;flex-wrap:nowrap;gap:8px}header nav{max-width:100%;flex-wrap:nowrap;overflow-x:auto;white-space:nowrap;padding:6px 0 10px}
-.liens{margin:0;justify-content:flex-start}
+.liens{margin:0;justify-content:flex-start}header nav a:nth-child(n+2):nth-child(-n+7){display:none}
 }
 .c1{--accent:#b7b4b8}.c2{--accent:#46a5e7}.c3{--accent:#ceced0}.c4{--accent:#df9241}.c5{--accent:#e8e9e8}.c6{--accent:#c94a5a}
 @media(min-width:1000px){
